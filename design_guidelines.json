@@ -1,0 +1,162 @@
+{
+  "app_name": "KisanVikas Farmer Suite",
+  "personality": "1 iOS-Native Clean (with Botanical Earth Accents)",
+  "personality_one_liner": "A grounded, high-clarity agricultural command center pairing botanical green tones with warm sand surfaces for rural clarity and effortless field productivity.",
+  "color": {
+    "surface": "#FDFBF7",
+    "onSurface": "#1B2A1C",
+    "surfaceSecondary": "#F4EFE6",
+    "onSurfaceSecondary": "#2C3E2D",
+    "surfaceTertiary": "#EAE3D2",
+    "onSurfaceTertiary": "#3B4E3C",
+    "surfaceInverse": "#142215",
+    "onSurfaceInverse": "#FDFBF7",
+    "brand": "#2E5A36",
+    "brandPrimary": "#2E5A36",
+    "onBrandPrimary": "#FFFFFF",
+    "brandSecondary": "#4E7C55",
+    "onBrandSecondary": "#FFFFFF",
+    "brandTertiary": "#D6E5D8",
+    "onBrandTertiary": "#1B2A1C",
+    "success": "#3B7A57",
+    "onSuccess": "#FFFFFF",
+    "warning": "#C27A2B",
+    "onWarning": "#FFFFFF",
+    "error": "#B84A39",
+    "onError": "#FFFFFF",
+    "info": "#3A6B80",
+    "onInfo": "#FFFFFF",
+    "border": "#E2DAC8",
+    "borderStrong": "#2E5A36",
+    "divider": "#E8E2D2",
+    "muted": "#6E7A6F",
+    "onBrand": "#FFFFFF"
+  },
+  "typography": {
+    "displayFontFamily": "Plus Jakarta Sans",
+    "textFontFamily": "Plus Jakarta Sans",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Generous vertical breathing room with comfortable touch targets (>=44pt) and 16pt screen padding.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "shadow_tier": "1",
+  "navigation": "bottom_tabs",
+  "icon_set": "Ionicons",
+  "glassmorphism": {
+    "enabled": true,
+    "do's": [
+      "Use frosted glass header and sticky action bar over scrolling field feeds",
+      "Apply translucent tinted base with 75% opacity over hero cards"
+    ],
+    "dont's": [
+      "Do not blur form fields or dense tabular data",
+      "Do not stack more than 2 glass surfaces per view"
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "expo-glass-effect",
+      "android": "expo-blur",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "expo-blur",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Home",
+      "purpose": "At-a-glance dashboard showing live weather, rainfall alerts, active crop health status, and quick shortcuts for tasks and market rates.",
+      "states": {
+        "loading": "Centered botanical spinner with subtle status text",
+        "empty": "Illustration of green fields with prompt to add your first farm plot",
+        "error": "Banner with readable message and Retry button"
+      },
+      "layout": "Sticky glass header with language selector (Hindi, English, Marathi) and profile quick-access. Scrollable feed with Weather & Rainfall Hero card, Quick Actions grid (Records, Crop Health, Market, Notes), Today's Calendar Reminders card, and Active Crops status list."
+    },
+    {
+      "name": "Farm Records & Tasks",
+      "purpose": "Manage farm plots, seasonal operations, and daily task checklists with priority and due dates.",
+      "states": {
+        "loading": "Centered spinner",
+        "empty": "Notebook icon with prompt to create first farm task or record",
+        "error": "Error message with Retry button"
+      },
+      "layout": "Segmented control for 'Active Tasks' vs 'Plot Ledger'. Card list with swipe actions, checklist toggles (≥44pt touch targets), and floating sticky primary button to Add Task/Record."
+    },
+    {
+      "name": "Crop Health Guidance",
+      "purpose": "Photo-based pest diagnosis, nutrient deficiency guides, and expert recommendations for healthy yield.",
+      "states": {
+        "loading": "Analyzing scan animation with spinner",
+        "empty": "Camera icon prompt to scan crop leaf for instant diagnosis",
+        "error": "Unable to connect to advisory database - Retry"
+      },
+      "layout": "Hero scanning banner with camera trigger, diagnostic history list with severity tags, and expert advice cards featuring botanical tinting."
+    },
+    {
+      "name": "Market & Sales",
+      "purpose": "Live mandi (market) price tracking, harvest planning, and buyer negotiation records.",
+      "states": {
+        "loading": "Loading mandi price feeds",
+        "empty": "Market stall illustration with prompt to select crop and region",
+        "error": "Failed to fetch live market rates - Retry"
+      },
+      "layout": "Search & filter header by crop and district. Live price trend cards with high/low indicators, and a Harvest Calculator widget with sticky 'Plan Sale' button."
+    },
+    {
+      "name": "Weather & Calendar",
+      "purpose": "Detailed 7-day rainfall forecast, soil moisture advisory, and crop calendar milestone reminders.",
+      "states": {
+        "loading": "Weather radar loader",
+        "empty": "Cloud icon with prompt to set farm location",
+        "error": "Weather service offline - Retry"
+      },
+      "layout": "Hourly forecast horizontal scroll, 7-day rainfall probability list, and monthly Crop Calendar milestone checklist with push-reminder toggles."
+    },
+    {
+      "name": "Photo Crop Notes",
+      "purpose": "Visual diary and timestamped photo notes for crop growth tracking and pest progression.",
+      "states": {
+        "loading": "Loading photo archive",
+        "empty": "Photo album illustration with prompt to snap first crop note",
+        "error": "Failed to load photos - Retry"
+      },
+      "layout": "Masonry/grid view of crop photo notes tagged with date, plot name, and voice/text observation notes. Floating action button to capture new photo note."
+    }
+  ],
+  "images": {
+    "hero_farm_banner": {
+      "url": "https://images.unsplash.com/photo-1621394988863-117a9fc6e77f",
+      "dark": "https://images.unsplash.com/photo-1596967302183-e9a3775a75ef",
+      "alt": "Lush green agricultural wheat field under open sky"
+    },
+    "empty_state_farm": {
+      "url": "https://images.unsplash.com/photo-1529159942819-334f07de4fe5",
+      "alt": "Green sprouting crops representing new farm records"
+    }
+  },
+  "instructions_to_main_agent": "Ensure multi-language support (Hindi, English, Marathi) is prominently accessible in the header on all main screens. Keep primary CTAs sticky at bottom with safe-area padding. Use Botanical Earth green tokens (#2E5A36) paired with warm sand surfaces (#FDFBF7) for rural field readability. Skip login as requested for v1 but include a profile/settings entry for quick setup. Verify all touch targets are >=44pt and all text contrast exceeds WCAG AA standards."
+}

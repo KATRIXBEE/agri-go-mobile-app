@@ -9,9 +9,15 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Use your voice to ask farming questions.",
+        "NSCameraUsageDescription": "Capture crop photos for notes.",
+        "NSPhotoLibraryUsageDescription": "Choose crop photos for notes."
+      },
       "bundleIdentifier": "com.emergent.agrigo.qlbfwt"
     },
     "android": {
+      "permissions": ["RECORD_AUDIO", "CAMERA", "READ_MEDIA_IMAGES"],
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#000000"
@@ -38,7 +44,8 @@
       "expo-image",
       "expo-secure-store",
       "expo-web-browser",
-      "expo-status-bar"
+      "expo-status-bar",
+      "expo-audio"
     ],
     "experiments": {
       "typedRoutes": true
